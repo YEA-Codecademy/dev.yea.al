@@ -5,6 +5,7 @@ Learning materials, templates, rules and the archive of **YEA! – Young Entrepr
 - [Rules](RULES.md)
 - [Learn](LEARN.md)
 - [Templates](TEMPLATES.md)
+- [Documents](documents/README.md)
 - [Archive](ARCHIVE.md)
 
 ## About YEA!

@@ -10,7 +10,7 @@ Start anywhere. No experience needed.
 4. Build the smallest thing that solves it. One problem, one main feature.
 5. Watch someone use it without helping them. Fix what confused them.
 
-Go deeper: [Business Model Canvas (video)](https://www.youtube.com/watch?v=QoAOzMTLP5s) · [Value Proposition Canvas (video)](https://www.youtube.com/watch?v=ReM1uqmVfP0) · [Design Thinking Canvas (PDF)](https://yea.al/wp-content/uploads/2023/11/Entrepreneurial-Design-Thinking-Canvas-1.pdf)
+Go deeper: [Business Model Canvas (video)](https://www.youtube.com/watch?v=QoAOzMTLP5s) · [Value Proposition Canvas (video)](https://www.youtube.com/watch?v=ReM1uqmVfP0) · [Design Thinking Canvas (PDF)](documents/worksheets/design-thinking-canvas-sq.pdf)
 
 ## 2. Build with AI
 

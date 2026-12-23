@@ -4,8 +4,9 @@ Copy, fill in, use.
 
 **Ready-made files (in Albanian):**
 
-- [Business plan (Word)](https://yea.al/wp-content/uploads/2026/12/YEA-Shablloni-Plani-i-Biznesit.docx)
-- [Presentation (PowerPoint)](https://yea.al/wp-content/uploads/2026/12/YEA-Shablloni-Prezantimi.pptx)
+- [Business plan (Word)](documents/templates/business-plan-sq.docx)
+- [Presentation (PowerPoint)](documents/templates/presentation-sq.pptx)
+- [All documents](documents/README.md)
 
 ## Project README
 
