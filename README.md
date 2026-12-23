@@ -6,7 +6,7 @@ Documents, templates, guides and archive of **YEA! – Young Entrepreneurs Alban
 
 **Current templates (2026):** [Business plan](documents/2026/2026-Business-Plan-Template.docx) · [Presentation](documents/2026/2026-Presentation-Template.pptx)
 
-Browse here: [Documents by year](documents) · [Guides](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
+Browse here: [How to use yea.al](GUIDE.md) ([shqip](UDHEZUES.md)) · [Documents by year](documents) · [Guides](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
 
 ## Add a document
 
