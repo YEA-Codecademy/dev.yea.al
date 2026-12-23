@@ -1,0 +1,12 @@
+---
+layout: null
+---
+{%- assign raw = site.repo_url | append: "/raw/main/documents/" -%}
+{"items":[
+{%- for group in site.data.documents -%}{%- for d in group.items -%}
+{"type":"document","title":{"en":{{ d.title | jsonify }},"sq":{{ d.sq | default: d.title | jsonify }},"de":{{ d.de | default: d.title | jsonify }}},"keywords":{{ d.about | append: " " | append: d.type | jsonify }},"url":{{ raw | append: group.year | append: "/" | append: d.file | jsonify }},{% if d.format == "PDF" %}"view":{{ "/documents/" | append: group.year | append: "/" | append: d.file | absolute_url | jsonify }},{% endif %}"format":{{ d.format | jsonify }},"lang":{{ d.lang | jsonify }},"size":{{ d.size | jsonify }},"year":"{{ group.year }}"},
+{%- endfor -%}{%- endfor -%}
+{%- for p in site.data.wiki_pages -%}
+{"type":"wiki","title":{"en":{{ p.en | jsonify }},"sq":{{ p.sq | jsonify }},"de":{{ p.de | jsonify }}},"keywords":{{ p.about | jsonify }},"url":{{ "/" | append: p.file | absolute_url | jsonify }}{% if p.sq_file %},"url_sq":{{ "/" | append: p.sq_file | absolute_url | jsonify }}{% endif %}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]}

@@ -1,0 +1,27 @@
+# Wiki pages that appear in the search on yea.al.
+- file: GUIDE.html
+  en: How to use yea.al
+  sq: Si të përdorësh yea.al
+  de: So nutzt du yea.al
+  sq_file: UDHEZUES.html
+  about: help guide find website ndihmë udhëzues Hilfe Anleitung
+- file: LEARN.html
+  en: "Guides: idea, AI, GitHub, web and pitching"
+  sq: "Udhëzues: ideja, AI, GitHub, web dhe prezantimi"
+  de: "Anleitungen: Idee, KI, GitHub, Web und Pitch"
+  about: learn MVP prompt prompting programming coding git pitch mëso programim kod lernen programmieren
+- file: TEMPLATES.html
+  en: Copy-paste templates
+  sq: Modele për t'i kopjuar
+  de: Vorlagen zum Kopieren
+  about: workshop plan event checklist project README punëtori listë Checkliste
+- file: ARCHIVE.html
+  en: YEA! archive
+  sq: Arkivi i YEA!-s
+  de: YEA! Archiv
+  about: awards winners history hackathon exchanges fituesit historia Gewinner Geschichte
+- file: RULES.html
+  en: Community rules
+  sq: Rregullat e komunitetit
+  de: Community-Regeln
+  about: privacy safety contributing privatësia siguria Datenschutz
