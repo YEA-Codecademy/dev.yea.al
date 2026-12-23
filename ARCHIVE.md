@@ -1,5 +1,7 @@
 # Archive
 
+[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
+
 What YEA! has done, newest first. We list projects, not students' names. To add something, use the [archive template](TEMPLATES.md#archive-entry).
 
 ## YEA! Awards

@@ -1,5 +1,7 @@
 # Learn
 
+[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
+
 Start anywhere. No experience needed.
 
 ## 1. From idea to first version
@@ -10,7 +12,7 @@ Start anywhere. No experience needed.
 4. Build the smallest thing that solves it. One problem, one main feature.
 5. Watch someone use it without helping them. Fix what confused them.
 
-Go deeper: [Business Model Canvas (video)](https://www.youtube.com/watch?v=QoAOzMTLP5s) · [Value Proposition Canvas (video)](https://www.youtube.com/watch?v=ReM1uqmVfP0) · [Design Thinking Canvas (PDF)](documents/worksheets/design-thinking-canvas-sq.pdf)
+Go deeper: [Business Model Canvas (video)](https://www.youtube.com/watch?v=QoAOzMTLP5s) · [Value Proposition Canvas (video)](https://www.youtube.com/watch?v=ReM1uqmVfP0) · [Design Thinking Canvas (PDF)](documents/2023/2023-Design-Thinking-Canvas.pdf)
 
 ## 2. Build with AI
 

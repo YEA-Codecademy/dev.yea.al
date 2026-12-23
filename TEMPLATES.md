@@ -1,12 +1,14 @@
 # Templates
 
+[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
+
 Copy, fill in, use.
 
-**Ready-made files (in Albanian):**
+**Ready-made files, 2026 (in Albanian):**
 
-- [Business plan (Word)](documents/templates/business-plan-sq.docx)
-- [Presentation (PowerPoint)](documents/templates/presentation-sq.pptx)
-- [All documents](documents/README.md)
+- [Business plan (Word)](documents/2026/2026-Business-Plan-Template.docx)
+- [Presentation (PowerPoint)](documents/2026/2026-Presentation-Template.pptx)
+- [All documents](README.md#-all-documents-by-year)
 
 ## Project README
 

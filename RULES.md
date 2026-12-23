@@ -1,5 +1,7 @@
 # Rules
 
+[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
+
 For everyone who takes part in this repo or a YEA! project.
 
 ## People
