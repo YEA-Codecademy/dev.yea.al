@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/wiki.css' | relative_url }}?v={{ site.github.build_revision | default: '1' }}">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="side">
+  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.png' | relative_url }}" alt="YEA! Young Entrepreneurs Albania" width="180" height="70"><span>Wiki</span></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Wiki">
+    <p>Documents</p>
+    <ul>
+      <li><a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
+      {% for group in site.data.documents %}<li><a href="{{ '/' | relative_url }}#y{{ group.year }}">{{ group.year }}{% if forloop.first %} <b>Latest</b>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+    <p>Learn and use</p>
+    <ul>
+      <li><a href="{{ '/LEARN.html' | relative_url }}"{% if page.url == '/LEARN.html' %} aria-current="page"{% endif %}>Guides</a></li>
+      <li><a href="{{ '/TEMPLATES.html' | relative_url }}"{% if page.url == '/TEMPLATES.html' %} aria-current="page"{% endif %}>Copy-paste templates</a></li>
+    </ul>
+    <p>About</p>
+    <ul>
+      <li><a href="{{ '/ARCHIVE.html' | relative_url }}"{% if page.url == '/ARCHIVE.html' %} aria-current="page"{% endif %}>Archive</a></li>
+      <li><a href="{{ '/RULES.html' | relative_url }}"{% if page.url == '/RULES.html' %} aria-current="page"{% endif %}>Rules</a></li>
+      <li><a href="{{ '/' | relative_url }}#join">Join YEA!</a></li>
+      <li><a href="{{ '/' | relative_url }}#shqip" lang="sq">Shqip</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="page">
+  <main id="content">
+{{ content }}
+  </main>
+  <footer>
+    <a href="https://yea.al">yea.al</a>
+    <a href="mailto:info@yea.al">info@yea.al</a>
+    <a href="https://www.instagram.com/yea.al/">Instagram</a>
+    <a href="{{ site.repo_url }}">GitHub</a>
+    <a href="{{ site.repo_url }}/edit/main/{{ page.path }}">Improve this page</a>
+  </footer>
+</div>
+<script>
+const b = document.querySelector('.menu'), n = document.getElementById('nav');
+b.addEventListener('click', () => b.setAttribute('aria-expanded', n.classList.toggle('open')));
+n.addEventListener('click', e => { if (e.target.closest('a')) { n.classList.remove('open'); b.setAttribute('aria-expanded', false); } });
+</script>
+</body>
+</html>

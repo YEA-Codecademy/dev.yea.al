@@ -1,7 +1,5 @@
 # Archive
 
-[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
-
 What YEA! has done, newest first. We list projects, not students' names. To add something, use the [archive template](TEMPLATES.md#archive-entry).
 
 ## YEA! Awards
@@ -38,5 +36,3 @@ Earlier editions: [2020](https://yea.al/2020/05/24/yea-next-generation-vol-4-awa
 - [All social projects](https://yea.al/yea-social-activities/)
 
 Everything else: [YEA! blog](https://yea.al/blog/)
-
-[← Home](README.md)

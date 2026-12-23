@@ -1,7 +1,5 @@
 # Rules
 
-[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
-
 For everyone who takes part in this repo or a YEA! project.
 
 ## People
@@ -27,5 +25,3 @@ For everyone who takes part in this repo or a YEA! project.
 
 11. AI is allowed. You must understand, check and be able to explain what you submit.
 12. Never paste personal data or secrets into an AI tool.
-
-[← Home](README.md)

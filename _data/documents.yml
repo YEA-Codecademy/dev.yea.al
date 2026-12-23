@@ -1,0 +1,123 @@
+# The document list on the home page.
+# To add one: put the file in documents/YEAR/, then add an entry here. Order here = order on the page.
+# type: Templates | Worksheets | Awards | After School | Events
+# current: true shows it at the top as a current version.
+
+- year: 2026
+  items:
+    - title: Business Plan Template
+      about: Ten chapters from the problem to the financial plan, with tables and a final checklist. For YEA! Awards 2027.
+      file: 2026-Business-Plan-Template.docx
+      type: Templates
+      format: Word
+      lang: Albanian
+      size: 66 KB
+      current: true
+    - title: Presentation Template
+      about: Eleven slides for presenting your idea to the jury.
+      file: 2026-Presentation-Template.pptx
+      type: Templates
+      format: PowerPoint
+      lang: Albanian
+      size: 124 KB
+      current: true
+
+- year: 2025
+  items:
+    - title: YEA! Awards 2025 – Info
+      about: Categories, prizes, phases and timeline of Vol. 9.
+      file: 2025-YEA-Awards-Info.pdf
+      type: Awards
+      format: PDF
+      lang: English
+      size: 10.6 MB
+    - title: YouthStart 2025 – Agenda
+      about: Programme of the European final hosted in Shkodër, 25–28 October.
+      file: 2025-YouthStart-Agenda.pdf
+      type: Events
+      format: PDF
+      lang: English
+      size: 2.5 MB
+    - title: After School 2025–26 – Rules
+      about: Rules for parents and children.
+      file: 2025-26-AfterSchool-Rules.pdf
+      type: After School
+      format: PDF
+      lang: Albanian
+      size: 126 KB
+    - title: After School 2025–26 – Parent consent
+      about: Information and consent form for parents.
+      file: 2025-26-AfterSchool-Parent-Consent.pdf
+      type: After School
+      format: PDF
+      lang: Albanian
+      size: 72 KB
+
+- year: 2024
+  items:
+    - title: YEA! Awards 2024 – Info
+      about: Categories, prizes and programme of Vol. 8.
+      file: 2024-YEA-Awards-Info.pdf
+      type: Awards
+      format: PDF
+      lang: Albanian
+      size: 12.1 MB
+    - title: YEA! Awards 2024 – Evaluation criteria
+      about: How the jury scored each category, out of 100 points.
+      file: 2024-YEA-Awards-Evaluation-Criteria.pdf
+      type: Awards
+      format: PDF
+      lang: Albanian
+      size: 121 KB
+    - title: YEA! Awards 2024 – Project template
+      about: Older version. Use the 2026 Business Plan Template instead.
+      file: 2024-YEA-Awards-Project-Template.docx
+      type: Templates
+      format: Word
+      lang: Albanian
+      size: 57 KB
+    - title: Scholarship motivation letter
+      about: Structure for a YEA! scholarship application letter.
+      file: 2024-Scholarship-Motivation-Letter.docx
+      type: Templates
+      format: Word
+      lang: Albanian
+      size: 117 KB
+
+- year: 2023
+  items:
+    - title: Design Thinking Canvas
+      about: Work through your idea in four fields, from user benefit to responsibility.
+      file: 2023-Design-Thinking-Canvas.pdf
+      type: Worksheets
+      format: PDF
+      lang: Albanian
+      size: 91 KB
+    - title: Purpose Venn Diagram
+      about: Find where what you love, do well and can offer the world meet.
+      file: 2023-Purpose-Venn-Diagram.pdf
+      type: Worksheets
+      format: PDF
+      lang: Albanian
+      size: 94 KB
+    - title: Perspective Cards
+      about: Four prompts for looking at your idea from a new angle.
+      file: 2023-Perspective-Cards.pdf
+      type: Worksheets
+      format: PDF
+      lang: Albanian
+      size: 90 KB
+    - title: SLEM Course Manual
+      about: Self-leadership, entrepreneurship and mindfulness workbook. 206 pages, Erasmus+ 2020-1-LI01-KA203-000190.
+      file: 2023-SLEM-Course-Manual.pdf
+      type: Worksheets
+      format: PDF
+      lang: English
+      size: 40.3 MB
+    - title: After School 2023–24 – Parent consent
+      about: Older version of the consent form.
+      file: 2023-24-AfterSchool-Parent-Consent.pdf
+      type: After School
+      format: PDF
+      lang: Albanian
+      size: 164 KB

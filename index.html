@@ -1,0 +1,97 @@
+---
+title: YEA! Wiki
+---
+{% assign raw = site.repo_url | append: "/raw/main/documents/" %}
+<h1>YEA! Wiki</h1>
+<p class="lead">Documents, templates and guides from YEA! – Young Entrepreneurs Albania. Free for everyone, not only our students.</p>
+
+<section class="current" aria-labelledby="latest">
+  <h2 id="latest">Start with the 2026 templates</h2>
+  <p>The current versions, ready for YEA! Awards 2027.</p>
+  <div class="two">
+  {% for group in site.data.documents %}{% for d in group.items %}{% if d.current %}
+    <div class="pick">
+      <h3>{{ d.title }}</h3>
+      <p>{{ d.about }}</p>
+      <p class="meta">{{ d.format }}, {{ d.lang }}, {{ d.size }}</p>
+      <a class="btn get" href="{{ raw }}{{ group.year }}/{{ d.file }}" aria-label="Download {{ d.title }}">Download</a>
+    </div>
+  {% endif %}{% endfor %}{% endfor %}
+  </div>
+</section>
+
+<h2 id="documents">All documents</h2>
+<div class="finder" hidden>
+  <input type="search" id="q" placeholder="Search documents" aria-label="Search documents">
+  <select id="t" aria-label="Type of document">
+    <option value="">All types</option>
+    <option>Templates</option>
+    <option>Worksheets</option>
+    <option>Awards</option>
+    <option>After School</option>
+    <option>Events</option>
+  </select>
+</div>
+<p class="meta">Dates, prizes and rules in documents from past years no longer apply.</p>
+
+{% for group in site.data.documents %}
+<section class="group">
+  <h3 class="year" id="y{{ group.year }}">{{ group.year }}</h3>
+  <ul class="docs">
+  {% for d in group.items %}
+    <li data-type="{{ d.type }}">
+      <div>
+        <strong>{{ d.title }}</strong>
+        <p>{{ d.about }}</p>
+        <span class="meta">{{ d.type }}. {{ d.format }}, {{ d.lang }}, {{ d.size }}</span>
+      </div>
+      <div class="acts">
+        {% if d.format == "PDF" %}<a class="btn see" href="{{ '/documents/' | append: group.year | append: '/' | append: d.file | relative_url }}" target="_blank" rel="noopener" aria-label="View {{ d.title }}">View</a>{% endif %}
+        <a class="btn get" href="{{ raw }}{{ group.year }}/{{ d.file }}" aria-label="Download {{ d.title }}">Download</a>
+      </div>
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<p class="none" role="status" hidden>No documents match. Try another word or choose “All types”.</p>
+
+<h2 id="join">Join YEA!</h2>
+<p>We're an Austrian–Albanian non-profit based in Shkodër, founded in 2016. We help young people learn practical skills and turn ideas into real projects.</p>
+<ul>
+  <li><strong>Students:</strong> choose a <a href="https://yea.al/projects/">programme</a> or <a href="https://yea.al/register-to-yea-award-2025/">register for YEA! Awards 2027</a></li>
+  <li><strong>Volunteers and mentors:</strong> <a href="https://yea.al/be-a-volunteer/">apply here</a></li>
+  <li><strong>Schools, NGOs and companies:</strong> <a href="https://yea.al/ngo-partnerships/">propose a partnership</a></li>
+  <li><strong>Everyone:</strong> <a href="{{ site.repo_url }}">improve this wiki on GitHub</a></li>
+</ul>
+
+<section lang="sq">
+<h2 id="shqip">Shqip</h2>
+<p>Kjo është wiki e hapur e YEA!-s: dokumente, modele, udhëzues dhe arkivi ynë. Është për këdo, jo vetëm për nxënësit tanë. Fillo me modelet e vitit 2026 në krye të faqes dhe kliko “Download” për t'i shkarkuar.</p>
+<p>Për të marrë pjesë, zgjidh një <a href="https://yea.al/projects/">program</a>, <a href="https://yea.al/be-a-volunteer/">bëhu vullnetar</a> ose na shkruaj te <a href="mailto:info@yea.al">info@yea.al</a>.</p>
+</section>
+
+<script>
+(() => {
+  const q = document.getElementById('q'), t = document.getElementById('t');
+  const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const groups = [...document.querySelectorAll('.group')].map(el => ({
+    el, items: [...el.querySelectorAll('li')].map(li => ({ li, text: plain(el.querySelector('h3').textContent + ' ' + li.firstElementChild.textContent) }))
+  }));
+  const run = () => {
+    const words = plain(q.value).split(/\s+/).filter(Boolean);
+    let total = 0;
+    for (const g of groups) {
+      let shown = 0;
+      for (const i of g.items) {
+        const ok = (!t.value || i.li.dataset.type === t.value) && words.every(w => i.text.includes(w));
+        i.li.hidden = !ok; shown += ok;
+      }
+      g.el.hidden = !shown; total += shown;
+    }
+    document.querySelector('.none').hidden = total > 0;
+  };
+  q.addEventListener('input', run); t.addEventListener('change', run);
+  document.querySelector('.finder').hidden = false;
+})();
+</script>

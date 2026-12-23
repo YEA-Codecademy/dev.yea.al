@@ -1,7 +1,5 @@
 # Learn
 
-[Home](README.md) · [Learn](LEARN.md) · [Templates](TEMPLATES.md) · [Archive](ARCHIVE.md) · [Rules](RULES.md)
-
 Start anywhere. No experience needed.
 
 ## 1. From idea to first version
@@ -56,5 +54,3 @@ Practise: [GitHub Skills](https://skills.github.com/)
 Problem → who has it → your solution → demo → how it pays for itself → team → what you need next.
 
 One idea per slide. Practise aloud with a timer, and prepare for the three hardest questions.
-
-[← Home](README.md)
