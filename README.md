@@ -19,7 +19,7 @@ The open knowledge base of **YEA! – Young Entrepreneurs Albania**: documents, 
 
 ## 📚 All documents by year
 
-To download, open a document and click **Download raw file**. 🇦🇱 Albanian · 🇬🇧 English
+Click a document to open or download it. 🇦🇱 Albanian · 🇬🇧 English
 
 ### 2025
 
